@@ -2,48 +2,67 @@
 
 Tote is a private, offline shopping list for Android. Plan trips with multiple lists, shop from reusable templates, and keep a purchase history on your device.
 
-## Screenshots
-
-![Four Tote screens showing list options, saved templates, manual sorting, and Quick add in light and dark mode](releases/preview.png)
-
 ## Install
 
 Download `Tote.apk` from the [latest GitHub release](https://github.com/Wildfox1601/tote-shopping-list/releases/latest). The APK supports Android 7 or later on ARM64 and x86-64. To keep your existing lists, open the APK and choose **Update** when prompted. The APK shipped with v1.3.0 uses the same signing key as earlier Tote previews.
 
-## Shopping
+## A shopping trip with Tote
+
+The list shows how many items you've bought, how much you need of each item, and which items are still **To buy**. The screenshots show the same list in both themes, including 1 kg of rice, a bunch of flowers, and six eggs.
+
+| Light mode | Dark mode |
+| :---: | :---: |
+| <img src="screenshots/Screenshot_1798532085.png" width="210" alt="Tote in light mode showing a five-item list, progress, quantities, and Quick add below the list"> | <img src="screenshots/Screenshot_1798531942.png" width="210" alt="The same five-item list in dark mode, with rice, flowers, eggs, bread, and milk"> |
 
 - Type a name and tap **+**. Include a measure before or after the name, such as `1kg dosa batter`, `milk 2ltrs` or `0.5 kg rice`. Tap the edit icon beside **+** to review details before adding.
 - Tap an item to change its name, illustration, quantity, unit, category, group or note. Quantities support up to three decimal places. Repeated entries combine compatible quantities in the same group. Adding 500 g to 1 kg gives 1500 g.
 - Tap the circle to mark a purchase. Tap the checkmark to move it back. **Clear bought** removes purchased items. **Undo** restores them.
-- Open **My lists** to create or switch lists. The top menu lets you rename, reset, clear or delete a list. **Clear list** keeps its name and groups. **Delete list** removes the list and its groups and is available when you have more than one list. Both actions ask for confirmation and offer **Undo**.
-- Choose **Sort → Manual order** and drag the handles beside items under **To buy**. With group headings on, drag within each group. To move an item to another group, tap it and change **Group**. Each list remembers its sort choice and manual order, even if you switch to sorting by name, category or newest first.
+- Choose **Sort** to order items by name, category or newest first. Choose **Manual order** to drag items into the order you plan to pick them up. Each list saves its sort choice and manual arrangement.
 
-## Templates
+## Multiple lists and reusable templates
+
+| My lists | Templates |
+| :---: | :---: |
+| <img src="screenshots/Screenshot_1798532106.png" width="210" alt="My lists menu showing two separate lists, how many items are left to buy, and buttons for New list and Templates"> | <img src="screenshots/Screenshot_1798532112.png" width="210" alt="Templates screen showing a saved five-item list and buttons to save, create, edit, and use templates"> |
+
+### Organize your lists
+
+Use **My lists** to switch between trips or start a new list. The number under each list tells you how many items you still need to buy. Use **⋯ → Manage groups** to organize a list by shop or errand. For example, create **Market** and **Pharmacy** groups to see what you need at each stop.
+
+Set **Add to** before adding new items, or tap an existing item and change its **Group**. With group headings visible, you can drag items within their group in **Manual order**. Removing a group moves its items to **Ungrouped**. Groups belong to one list.
+
+Use **⋯** to rename a list, uncheck every item, or clear the list and keep its groups. With two or more lists, the menu also offers **Delete list**. Clearing or deleting a list asks for confirmation and offers **Undo**.
+
+### Reuse a regular shopping list
 
 Open **My lists → Templates** or **⋯ → Templates**. Choose **Save current list** to include every item, even ones you already bought, or **New template** to start from scratch.
 
-Name the template, add or edit items and groups, and drag the handles to arrange the items. Tap **Save template**. Use the pencil icon to edit a saved template or delete it.
+Give the template a name such as **Weekly groceries**, adjust the items and groups, and drag the handles to arrange the items. Tap **Save template**. Use the pencil icon to edit or delete a saved template.
 
-Tap **Use template** and confirm a new list name. The new list retains amounts, illustrations, notes, categories, groups and sort order. Every item starts unchecked. Shopping with the new list leaves the template intact. Changing a template leaves previous trips intact.
+Tap **Use template** and confirm a new list name. The new list copies amounts, illustrations, notes, categories, groups and sort order. Every item starts unchecked so you can use the template again for your next trip.
 
-## Purchase history
+## Quick add and purchase history
 
-Open **⋯ → Purchase history** to see purchases from all lists by local date, newest first. Each check-off records the time, item, amount, note, list and group at purchase. Bought items imported from older versions appear under **Before this update** because the previous app did not record their purchase times.
+| Quick add | Purchase history |
+| :---: | :---: |
+| <img src="screenshots/Screenshot_1798532097.png" width="210" alt="Quick add catalog with category filters and illustrated tiles for milk, bread, eggs, produce, and pantry items"> | <img src="screenshots/Screenshot_1798532144.png" width="210" alt="Purchase history grouped by date, showing six eggs and one kilogram of rice with their list and purchase time"> |
 
-Unticking one item retracts that purchase. **Clear bought**, **Clear list**, **Uncheck all**, deleting a list or adding a bought item again keeps past purchases. Use the trash icon in Purchase history to clear all records and reset Frequent. Existing lists and previously exported backup files stay unchanged.
+### Find and add items
 
-## Quick add
-
-Tap a tile to add it. Search with the magnifier, or open **⋯ → Search Quick add** from anywhere in a long list. Search works offline with English, Tamil and common Tanglish spellings. Try *arisi*, *paal*, *muttai*, *pazham*, *thengai*, *poovu*, *vengaiyam*, *thakaali*, *pundu*, *manjal* or *pudina*. The illustration picker uses the same dictionary. Swipe the category row to see more filters.
+Tap an illustrated tile to add an item to the current list. Swipe the category row to browse shortcuts, use the magnifier to search, or open **⋯ → Search Quick add** from a long list. The search and illustration picker work offline in English, Tamil and common Tanglish spellings. Try **arisi** for rice, **paal** for milk, **muttai** for eggs, or **pudina** for mint.
 
 - **Frequent** automatically shows items checked off at least twice across your lists. One purchase counts once regardless of quantity. Items are ranked by purchase count, then by most recent purchase. Tap a tile to reuse its saved shortcut or the last amount you purchased. Long-press a frequent item to customize it.
 - Use the sliders beside **Quick add** to create shortcuts, edit them or manage categories. Long-press any tile to edit it directly. Set a default amount and choose **Move to top of Quick add** for frequent purchases.
 - Tap the illustration in the item editor to browse 84 bundled designs. Use the smiley button to pick an emoji from your keyboard. Deleting a shortcut leaves the artwork and existing list entries available.
 - Choose **Save to Quick add** when editing an item that does not have a shortcut yet. Shortcuts and categories are shared across lists. Removing a category moves its contents to **Other**.
 
-## Shops and appearance
+### Look up what you bought
 
-Use **⋯ → Manage groups** to create groups for shops or errands. **Add to** sets the destination for new items. You can move an existing item in its editor. Disabling group headings keeps the assignments. Removing a group moves its items to **Ungrouped**. Groups belong to one list.
+Open **⋯ → Purchase history** to see purchases across your lists, grouped by date with the newest first. Each check-off records the time, item, amount, note, list and group at purchase. Older purchases with no recorded time appear under **Before this update**.
+
+Unchecking an item retracts that purchase. **Clear bought**, **Clear list**, **Uncheck all**, deleting a list, and adding a bought item again keep past purchases. Use the trash icon in Purchase history to clear purchase records and reset **Frequent**.
+
+## Appearance
 
 Open **⋯ → Settings** to choose **Light**, **Dark** or **System**. The selection is saved on this device.
 
