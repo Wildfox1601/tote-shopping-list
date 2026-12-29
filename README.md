@@ -2,6 +2,8 @@
 
 Tote is a private, offline shopping list for Android. Plan trips with multiple lists, shop from reusable templates, and keep a purchase history on your device.
 
+![Tote overview showing list options, saved templates, manual ordering, and Quick add in light and dark mode](releases/preview.png)
+
 ## Install
 
 Download `Tote.apk` from the [latest GitHub release](https://github.com/Wildfox1601/tote-shopping-list/releases/latest). The APK supports Android 7 or later on ARM64 and x86-64. To keep your existing lists, open the APK and choose **Update** when prompted. The APK shipped with v1.3.0 uses the same signing key as earlier Tote previews.
